@@ -1,0 +1,69 @@
+$date
+  Tue Dec  8 22:29:11 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module top $end
+$var reg 1 ! clk $end
+$var reg 8 " segments_out[7:0] $end
+$var reg 4 # digits_out[3:0] $end
+$var reg 14 $ disp_val[13:0] $end
+$var reg 1 % disp_val_valid $end
+$var reg 1 & tick $end
+$var integer 32 ' tick_clk_cntr $end
+$var reg 1 ( init_done $end
+$scope module display $end
+$var reg 1 ) clk $end
+$var reg 1 * rst_n $end
+$var reg 1 + tick $end
+$var reg 8 , segments[7:0] $end
+$var reg 4 - digits[3:0] $end
+$var reg 14 . disp_val[13:0] $end
+$var reg 1 / disp_val_valid $end
+$var reg 4 0 dp_pos[3:0] $end
+$var reg 8 1 dig_1[7:0] $end
+$var reg 8 2 dig_2[7:0] $end
+$var reg 8 3 dig_3[7:0] $end
+$var reg 8 4 dig_4[7:0] $end
+$var reg 2 5 dig_sel[1:0] $end
+$var reg 8 6 nseg[7:0] $end
+$var reg 4 7 ndig[3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+U!
+b00000000 "
+b0000 #
+b00000000000000 $
+0%
+0&
+b0 '
+0(
+U)
+1*
+0+
+b00000000 ,
+b0000 -
+b00100001011001 .
+0/
+b0100 0
+b00000000 1
+b00000000 2
+b00000000 3
+b00000000 4
+b00 5
+b00000000 6
+b0000 7
